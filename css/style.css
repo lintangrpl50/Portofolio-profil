@@ -228,6 +228,7 @@ button {
 
 .hampir-penuh {
   background-color: var(--warna-aksen);
+  color: var(--warna-aksen)
 }
 
 .tombol-kedua {
